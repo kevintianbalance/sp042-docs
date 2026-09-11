@@ -1,0 +1,33 @@
+id = "SP-042"
+name = "SP-042 Radio node helper (invented demo data)"
+
+# Roles (B00): what each member may record. dara is a project manager only.
+[members]
+kevin = ["pm", "developer"]
+dara = ["pm"]
+anna = ["developer"]
+bo = ["developer"]
+chen = ["developer"]
+
+# Time plan defaults (B03), in working days (Mon-Fri). A pm can set a target per item.
+[plan]
+story_lead_days = 30
+spec_lead_days = 10
+step_days = { spec = 3, code = 4, blocktest = 4, integrate = 1, ai_review = 1, self_review = 1 }
+
+# External data (B05) read with the [[mcp]] server "bugs" of workbench.toml: the demo bug
+# tracker of this workbench (invented demo data).
+[external]
+bugs = { server = "bugs", tool = "open_bugs", args = { product = "SP-042" } }
+info = { server = "bugs", tool = "project_info", args = { id = "SP-042" } }
+
+[[code_repos]]
+name = "sp042-code"
+url = "https://github.com/kevintianbalance/sp042-code.git"
+github = "kevintianbalance/sp042-code"
+branch = "main"
+test_paths = ["blocktest/"]
+
+[code_repos.checks]
+unit = "unit-tests"
+blocktest = "blocktest"

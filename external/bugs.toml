@@ -1,0 +1,34 @@
+# The demo bug tracker's data (invented demo data): read by this workbench's own MCP server
+# at /mcp/demo-bugs, tools open_bugs and project_info. Not a real tracker; links go nowhere.
+
+[info]
+phase = "System test"
+release = "R3 week 51"
+
+[[bugs]]
+id = "DEMO-101"
+item = "US-01"
+title = "A cell restart loses the newest alarm"
+state = "open"
+link = "https://example.invalid/bugs/DEMO-101"
+
+[[bugs]]
+id = "DEMO-102"
+item = "US-01"
+title = "Restart takes longer than the 5 s limit on a loaded node"
+state = "open"
+link = "https://example.invalid/bugs/DEMO-102"
+
+[[bugs]]
+id = "DEMO-103"
+item = "US-02"
+title = "Filter on severity ignores minor alarms"
+state = "open"
+link = "https://example.invalid/bugs/DEMO-103"
+
+[[bugs]]
+id = "DEMO-104"
+item = "US-04"
+title = "Heartbeat interval off by one second"
+state = "closed"
+link = "https://example.invalid/bugs/DEMO-104"
