@@ -1,0 +1,19 @@
+{
+  "at": "2026-09-18T14:16:16Z",
+  "based_on": {
+    "blob": "061d1b0d3fb5a7c9f855038d2fdc879b92c1b4d6",
+    "path": "stories/US-04-heartbeat.md"
+  },
+  "by": "bo",
+  "data": {
+    "criteria": {
+      "AC1": "edc15de1372f3891d31c187b82f3ee6618747772",
+      "AC2": "3d58a035ffb0d4ed84ccad07be5098d6e3f184f5"
+    }
+  },
+  "id": "20260918T141616Z_bo_0893",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-04",
+  "type": "story.ready"
+}
