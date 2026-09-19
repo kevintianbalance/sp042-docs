@@ -1,0 +1,14 @@
+{
+  "at": "2026-09-19T16:16:16Z",
+  "based_on": null,
+  "by": "chen",
+  "data": {
+    "question": true,
+    "text": "Is 5 s the default for every node type?"
+  },
+  "id": "20260919T161616Z_chen_eb78",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-04.1",
+  "type": "comment.added"
+}
