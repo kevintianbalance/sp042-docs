@@ -1,0 +1,18 @@
+{
+  "at": "2026-09-20T14:16:16Z",
+  "based_on": {
+    "blob": "77baed1e703abcb2dad01146cf73b202966990af",
+    "path": "specs/FS-04.1-heartbeat-send.md"
+  },
+  "by": "anna",
+  "data": {
+    "criteria": {
+      "AC1": "edc15de1372f3891d31c187b82f3ee6618747772"
+    }
+  },
+  "id": "20260920T141616Z_anna_68bc",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-04.1",
+  "type": "spec.approved"
+}
