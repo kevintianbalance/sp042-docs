@@ -1,0 +1,13 @@
+{
+  "at": "2026-09-22T18:16:16Z",
+  "based_on": null,
+  "by": "bo",
+  "data": {
+    "sha": "12cb442bbe0a9ed5c23d884c60f7e77dd3837a9f"
+  },
+  "id": "20260922T181616Z_bo_ecfd",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-04.1",
+  "type": "blocktest.accepted"
+}
