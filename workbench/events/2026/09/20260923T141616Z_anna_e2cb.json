@@ -1,0 +1,17 @@
+{
+  "at": "2026-09-23T14:16:16Z",
+  "based_on": null,
+  "by": "anna",
+  "data": {
+    "dismissed": 1,
+    "findings": 4,
+    "fixed": 3,
+    "reasons": "one finding is a style preference",
+    "sha": "12cb442bbe0a9ed5c23d884c60f7e77dd3837a9f"
+  },
+  "id": "20260923T141616Z_anna_e2cb",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-04.1",
+  "type": "ai_review.handled"
+}
