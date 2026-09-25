@@ -1,0 +1,18 @@
+{
+  "at": "2026-09-25T14:16:16Z",
+  "based_on": {
+    "blob": "ee5d26b11db514cf62bed6d29b3166fb2c94db95",
+    "path": "specs/FS-04.2-heartbeat-missed.md"
+  },
+  "by": "anna",
+  "data": {
+    "criteria": {
+      "AC2": "3d58a035ffb0d4ed84ccad07be5098d6e3f184f5"
+    }
+  },
+  "id": "20260925T141616Z_anna_dc89",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-04.2",
+  "type": "spec.approved"
+}
