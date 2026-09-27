@@ -1,0 +1,13 @@
+{
+  "at": "2026-09-27T18:16:16Z",
+  "based_on": null,
+  "by": "dara",
+  "data": {
+    "sha": "af8e87a8adef5a05d241dbafb37501f36ac7f577"
+  },
+  "id": "20260927T181616Z_dara_c342",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-04.2",
+  "type": "blocktest.accepted"
+}
