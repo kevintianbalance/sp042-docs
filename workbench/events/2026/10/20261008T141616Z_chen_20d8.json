@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-08T14:16:16Z",
+  "based_on": {
+    "blob": "90391eec06d958b7996ba83c7eac4b4b239000e2",
+    "path": "stories/US-05-log-rotation.md"
+  },
+  "by": "chen",
+  "data": {
+    "criteria": {
+      "AC1": "a067b6e81ca1f982d78eb735af5a3e2e27575f55",
+      "AC2": "abf2ece609f2bd1a4397f545f1e2694ae70751c8"
+    }
+  },
+  "id": "20261008T141616Z_chen_20d8",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-05",
+  "type": "story.ready"
+}
