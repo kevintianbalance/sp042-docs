@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-11T14:16:16Z",
+  "based_on": {
+    "blob": "7124251c2eaabb5d85348c4c8cae9d6cc928e4af",
+    "path": "specs/FS-05.1-rotate-by-size.md"
+  },
+  "by": "bo",
+  "data": {
+    "criteria": {
+      "AC1": "a067b6e81ca1f982d78eb735af5a3e2e27575f55"
+    }
+  },
+  "id": "20261011T141616Z_bo_1344",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-05.1",
+  "type": "spec.approved"
+}
