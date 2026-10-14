@@ -1,0 +1,14 @@
+{
+  "at": "2026-10-14T19:16:16Z",
+  "based_on": null,
+  "by": "chen",
+  "data": {
+    "decisions": "kept the interface small",
+    "sha": "e32a4d7e2cd0682ca320595a03d08bf9789dfa98"
+  },
+  "id": "20261014T191616Z_chen_a9e1",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-05.1",
+  "type": "self_review.signed_off"
+}
