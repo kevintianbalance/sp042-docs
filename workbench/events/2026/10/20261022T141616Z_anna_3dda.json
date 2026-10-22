@@ -1,0 +1,14 @@
+{
+  "at": "2026-10-22T14:16:16Z",
+  "based_on": null,
+  "by": "anna",
+  "data": {
+    "date": "2026-10-22",
+    "text": "Blocktests start in parallel with code"
+  },
+  "id": "20261022T141616Z_anna_3dda",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "SP-042",
+  "type": "process.change"
+}
