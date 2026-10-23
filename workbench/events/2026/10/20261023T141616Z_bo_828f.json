@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-23T14:16:16Z",
+  "based_on": {
+    "blob": "2ae2b80012eab6b802627a529f878a3777a43943",
+    "path": "specs/FS-05.2-keep-n-files.md"
+  },
+  "by": "bo",
+  "data": {
+    "criteria": {
+      "AC2": "abf2ece609f2bd1a4397f545f1e2694ae70751c8"
+    }
+  },
+  "id": "20261023T141616Z_bo_828f",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-05.2",
+  "type": "spec.approved"
+}
