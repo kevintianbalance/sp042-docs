@@ -1,0 +1,17 @@
+{
+  "at": "2026-10-26T14:16:16Z",
+  "based_on": null,
+  "by": "chen",
+  "data": {
+    "dismissed": 0,
+    "findings": 1,
+    "fixed": 1,
+    "reasons": "",
+    "sha": "88c7903d19cba4d8767e3af71e92b75c50824045"
+  },
+  "id": "20261026T141616Z_chen_f29e",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-05.2",
+  "type": "ai_review.handled"
+}
