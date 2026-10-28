@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-28T14:16:16Z",
+  "based_on": {
+    "blob": "ebb787387b9866e50fd2959f252622a64a87fb81",
+    "path": "stories/US-06-config-reload.md"
+  },
+  "by": "dara",
+  "data": {
+    "criteria": {
+      "AC1": "9b5df0f032f028e874be2fe30e4bc9114c6af318",
+      "AC2": "7b4af5025aa47e60336f7bf665b3a799f750f93b"
+    }
+  },
+  "id": "20261028T141616Z_dara_3bf2",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-06",
+  "type": "story.ready"
+}
