@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-30T14:16:16Z",
+  "based_on": {
+    "blob": "3bf48a3f0ef1e842b8f2317073e03d8ad87a8e99",
+    "path": "specs/FS-06.1-parse-config.md"
+  },
+  "by": "chen",
+  "data": {
+    "criteria": {
+      "AC1": "9b5df0f032f028e874be2fe30e4bc9114c6af318"
+    }
+  },
+  "id": "20261030T141616Z_chen_2efe",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-06.1",
+  "type": "spec.approved"
+}
