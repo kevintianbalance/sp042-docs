@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-02T19:16:16Z",
+  "based_on": null,
+  "by": "anna",
+  "data": {
+    "decisions": "kept the interface small",
+    "sha": "da41fbb687b200b9bd7f9e60266d078b084ada29"
+  },
+  "id": "20261102T191616Z_anna_d149",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-06.1",
+  "type": "self_review.signed_off"
+}
