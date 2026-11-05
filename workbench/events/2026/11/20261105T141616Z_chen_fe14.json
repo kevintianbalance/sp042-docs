@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-05T14:16:16Z",
+  "based_on": {
+    "blob": "ef2d66fbf3b5eae4ae3e5a0a6433731954564638",
+    "path": "specs/FS-06.2-reload-config.md"
+  },
+  "by": "chen",
+  "data": {
+    "criteria": {
+      "AC2": "7b4af5025aa47e60336f7bf665b3a799f750f93b"
+    }
+  },
+  "id": "20261105T141616Z_chen_fe14",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-06.2",
+  "type": "spec.approved"
+}
