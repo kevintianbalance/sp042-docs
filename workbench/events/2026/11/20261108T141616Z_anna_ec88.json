@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-08T14:16:16Z",
+  "based_on": null,
+  "by": "anna",
+  "data": {
+    "dismissed": 0,
+    "findings": 0,
+    "fixed": 0,
+    "reasons": "",
+    "sha": "391f58349bdd6866402c620eb98044182737a06c"
+  },
+  "id": "20261108T141616Z_anna_ec88",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-06.2",
+  "type": "ai_review.handled"
+}
