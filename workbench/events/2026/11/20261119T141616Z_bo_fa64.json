@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-19T14:16:16Z",
+  "based_on": {
+    "blob": "6d3804df6942eb17df7cee60d0f268d0e1f30ddd",
+    "path": "stories/US-01-cell-restart.md"
+  },
+  "by": "bo",
+  "data": {
+    "criteria": {
+      "AC1": "7fa1aaf4aff0d78080f3c5277ecb9a30eafc8aaa",
+      "AC2": "22ba246c205a04366407b381b5eb2fa0af83648b"
+    }
+  },
+  "id": "20261119T141616Z_bo_fa64",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-01",
+  "type": "story.ready"
+}
