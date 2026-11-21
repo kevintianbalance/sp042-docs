@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-21T15:16:16Z",
+  "based_on": {
+    "blob": "6492f1364a10ace0885b12eed4eace90501c75d5",
+    "path": "specs/FS-01.2-keep-alarms.md"
+  },
+  "by": "chen",
+  "data": {
+    "criteria": {
+      "AC2": "22ba246c205a04366407b381b5eb2fa0af83648b"
+    }
+  },
+  "id": "20261121T151616Z_chen_dd81",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-01.2",
+  "type": "spec.approved"
+}
