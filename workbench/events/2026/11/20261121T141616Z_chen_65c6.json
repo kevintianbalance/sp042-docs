@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-21T14:16:16Z",
+  "based_on": {
+    "blob": "6d2181881a7c0b9f0e32993729ada56b71aae077",
+    "path": "specs/FS-01.1-restart-cell.md"
+  },
+  "by": "chen",
+  "data": {
+    "criteria": {
+      "AC1": "7fa1aaf4aff0d78080f3c5277ecb9a30eafc8aaa"
+    }
+  },
+  "id": "20261121T141616Z_chen_65c6",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-01.1",
+  "type": "spec.approved"
+}
