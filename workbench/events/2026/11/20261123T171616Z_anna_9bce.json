@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-23T17:16:16Z",
+  "based_on": {
+    "blob": "922e58800c7236abdfbbcca7639cc376d5554859",
+    "path": "stories/US-02-alarm-filter.md"
+  },
+  "by": "anna",
+  "data": {
+    "criteria": {
+      "AC1": "d1ecc1105cbe6ce02ca9dc049c9907b5f59ec925",
+      "AC2": "3734cc330dfc452fdbe2030855631eae74bbc047"
+    }
+  },
+  "id": "20261123T171616Z_anna_9bce",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-02",
+  "type": "story.ready"
+}
