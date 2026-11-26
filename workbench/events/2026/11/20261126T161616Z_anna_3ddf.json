@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-26T16:16:16Z",
+  "based_on": {
+    "blob": "147f06de91ba35dff553fe4edc8e89bd066f6ca3",
+    "path": "specs/FS-02.1-alarm-filter.md"
+  },
+  "by": "anna",
+  "data": {
+    "criteria": {
+      "AC1": "d1ecc1105cbe6ce02ca9dc049c9907b5f59ec925"
+    }
+  },
+  "id": "20261126T161616Z_anna_3ddf",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-02.1",
+  "type": "spec.approved"
+}
