@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-27T12:16:16Z",
+  "based_on": null,
+  "by": "bo",
+  "data": {
+    "dismissed": 1,
+    "findings": 3,
+    "fixed": 2,
+    "reasons": "locking is checked by the caller",
+    "sha": "3eb8c9c0a365d980389e3dadbefc1d2cf4333f5d"
+  },
+  "id": "20261127T121616Z_bo_ebb6",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-01.1",
+  "type": "ai_review.handled"
+}
