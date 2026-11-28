@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-28T18:16:16Z",
+  "based_on": null,
+  "by": "anna",
+  "data": {
+    "sha": "0091c3091b80c00321295326c97b8fbd6c7f0428"
+  },
+  "id": "20261128T181616Z_anna_a3ea",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-01.2",
+  "type": "blocktest.accepted"
+}
