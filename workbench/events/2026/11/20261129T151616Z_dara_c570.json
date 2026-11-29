@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-29T15:16:16Z",
+  "based_on": null,
+  "by": "dara",
+  "data": {
+    "question": true,
+    "text": "v2 hides cleared alarms. Does PR #10 need a change before the spec is approved again?"
+  },
+  "id": "20261129T151616Z_dara_c570",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-02.1",
+  "type": "comment.added"
+}
