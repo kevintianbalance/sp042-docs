@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-02T14:16:16Z",
+  "based_on": {
+    "blob": "ecb0f087bb0714ab3e5c144b38e4beda30c091ee",
+    "path": "stories/US-03-counter-export.md"
+  },
+  "by": "chen",
+  "data": {
+    "criteria": {
+      "AC1": "d3e4865a7bc2808511e93f1d76d85402e6847399"
+    }
+  },
+  "id": "20261202T141616Z_chen_bf96",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-03",
+  "type": "story.ready"
+}
