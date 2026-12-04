@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-04T14:16:16Z",
+  "based_on": null,
+  "by": "dara",
+  "data": {
+    "lead_days": 12
+  },
+  "id": "20261204T141616Z_dara_b2db",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "FS-01.2",
+  "type": "plan.set"
+}
