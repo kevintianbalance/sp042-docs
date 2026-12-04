@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-04T14:16:16Z",
+  "based_on": null,
+  "by": "dara",
+  "data": {
+    "lead_days": 5
+  },
+  "id": "20261204T141616Z_dara_6e4f",
+  "identity": "picker",
+  "project": "SP-042",
+  "target": "US-02",
+  "type": "plan.set"
+}
