@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-09T10:13:13Z",
+  "based_on": null,
+  "by": "kevin",
+  "data": {
+    "decisions": "it looks good.",
+    "sha": "3eb8c9c0a365d980389e3dadbefc1d2cf4333f5d"
+  },
+  "id": "20261209T101313Z_kevin_9d8d",
+  "identity": "databricks",
+  "project": "SP-042",
+  "target": "FS-01.1",
+  "type": "self_review.signed_off"
+}
