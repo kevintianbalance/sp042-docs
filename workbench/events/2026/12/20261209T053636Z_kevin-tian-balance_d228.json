@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-09T05:36:36Z",
+  "based_on": null,
+  "by": "kevin-tian-balance",
+  "data": {
+    "dismissed": 0,
+    "findings": 3,
+    "fixed": 3,
+    "reasons": "",
+    "sha": "0091c3091b80c00321295326c97b8fbd6c7f0428"
+  },
+  "id": "20261209T053636Z_kevin-tian-balance_d228",
+  "identity": "databricks",
+  "project": "SP-042",
+  "target": "FS-01.2",
+  "type": "ai_review.handled"
+}
