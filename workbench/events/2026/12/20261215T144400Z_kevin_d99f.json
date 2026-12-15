@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-15T14:44:00Z",
+  "based_on": null,
+  "by": "kevin",
+  "data": {
+    "dismissed": 0,
+    "findings": 0,
+    "fixed": 0,
+    "reasons": "it is ok",
+    "sha": "0091c3091b80c00321295326c97b8fbd6c7f0428"
+  },
+  "id": "20261215T144400Z_kevin_d99f",
+  "identity": "databricks",
+  "project": "SP-042",
+  "target": "FS-01.2",
+  "type": "ai_review.handled"
+}
